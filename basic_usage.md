@@ -17,14 +17,13 @@ See [Configuration array](configuration_array).
 ## Execute  
 1. Call `lc_wpgenconf()`
 ```
-$html = lc_wpgenconf('wpgenconf-demo', wpgenconf_demo_configuration_definition());  
+$html = lc_wpgenconf('wpgenconf-demo');  
 ```
-_Note_: `lc_wpgenconf()` accepts a third boolean argument, if set to `true` the html chunk will also be echoed.  
 
 _Note_: It may be a good idea to check if the plugin has been correctly loaded before calling it and fail nicely if not. For example : 
 ```
 if(function_exists('lc_wpgenconf') {
-  lc_wpgenconf('wpgenconf-demo', wpgenconf_demo_configuration_definition(), true);
+  lc_wpgenconf('wpgenconf-demo');
 } else {
   echo 'lc-wpgenconf not loaded';
 }
